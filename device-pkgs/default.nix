@@ -70,6 +70,13 @@ let
   mkRcmBootScript = { kernelPath, initrdPath, kernelCmdline, ... }@args: mkFlashScriptAuto (
     builtins.removeAttrs args [ "kernelPath" "initrdPath" "kernelCmdline" ] // {
       preFlashCommands = ''
+        WORKDIR=$(pwd);
+        
+        #For enabling preFlash commands for rcmbootflash script
+        ${cfg.flashScriptOverrides.preFlashCommands}
+
+        echo "Preparing RCM boot with kernel: ${kernelPath}, initrd: ${initrdPath}"
+        # Copy kernel and initrd to expected locations
         cp ${kernelPath} kernel/Image
         cp ${initrdPath} bootloader/l4t_initrd.img
 

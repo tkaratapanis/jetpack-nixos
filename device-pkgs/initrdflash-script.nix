@@ -179,4 +179,8 @@ in
     exit 1
   fi
   echo "Device reported flashing succeeded. Device should be rebooting."
+
+  # Run user-provided host-side post-flash commands (only on success).
+  echo "Running post-flash commands..."
+  ${cfg.flashScriptOverrides.postFlashCommands}
 ''
