@@ -9,7 +9,7 @@
     "path": "/nix/store/djry5289lvz2gp1s0kav7vmyia14bp3m-3.5.0",
     "rev": "d33bb80cc249fcb5591b93f390a87e4f92274ce8",
     "sha256": "02xj519xxpmfdyw3ymaj93605gm646w1ra77531xh4b5ld359ckx",
-    "url": "https://nv-tegra.nvidia.com/3rdparty/libnl/3.5.0.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/3rdparty/libnl/3.5.0.git"
   },
   "hardware/nvidia/platform/t19x/common": {
     "date": "2023-05-28T22:52:08-07:00",
@@ -21,7 +21,7 @@
     "path": "/nix/store/9509cfg3sbzzmm766qj59m9qzhj1m4k9-common",
     "rev": "cab72a3f1109d333c5e164079e92e20e32f7ceb1",
     "sha256": "18zivxawny9lzja2w818rvml9vqpmv4awda1h9h1lm0xz6fbmiyg",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t19x/common.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t19x/common.git"
   },
   "hardware/nvidia/platform/t19x/galen-industrial/kernel-dts": {
     "date": "2023-01-04T23:36:30-08:00",
@@ -33,7 +33,7 @@
     "path": "/nix/store/ndm7hwxi99zw3nairawlzr0h2k55rb8n-galen-industrial-dts",
     "rev": "67826e84bc0f78b2b47f4142233370c1c2919236",
     "sha256": "12xmmdjx85c9mpa23b46kp896hikrjl2m9bl2n4bcjq5gl8cppjm",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t19x/galen-industrial-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t19x/galen-industrial-dts.git"
   },
   "hardware/nvidia/platform/t19x/galen/kernel-dts": {
     "date": "2023-08-29T23:52:30-07:00",
@@ -45,7 +45,7 @@
     "path": "/nix/store/wsahdgfqxpb8540b80466lvkv7x5gmp9-stardust-dts",
     "rev": "7df2f4ff0149dab335145088b1027b404b4b3df3",
     "sha256": "1r82h5yym5nbr94l8w97bvrwlpvlamjcvq7vj7xz8yvn07sx6gba",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t19x/stardust-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t19x/stardust-dts.git"
   },
   "hardware/nvidia/platform/t19x/jakku/kernel-dts": {
     "date": "2023-11-24T02:04:24-08:00",
@@ -57,7 +57,7 @@
     "path": "/nix/store/ryidr4vh2f4fwsdbcxizrw0h23b2f8p3-jakku-dts",
     "rev": "3d08e2b53acd7a87f1760489c15e0575bf1009c9",
     "sha256": "15i0219kv0ndf0k825ks6394pnvcgz4l10wn29v6sqx8djqbqs1h",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t19x/jakku-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t19x/jakku-dts.git"
   },
   "hardware/nvidia/platform/t19x/mccoy/kernel-dts": {
     "date": "2022-12-16T03:36:34-08:00",
@@ -69,7 +69,7 @@
     "path": "/nix/store/ylcif39m1ycrcvi25d4k57kk3nafg8r3-mccoy-dts",
     "rev": "ef34f875294270e94d713abd456ad39efffb9f30",
     "sha256": "0d9irsz2phq5wbqnqcnnp5v5piq742ibh0fbb712wa1pw7xfr4y8",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t19x/mccoy-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t19x/mccoy-dts.git"
   },
   "hardware/nvidia/platform/t23x/common/kernel-dts": {
     "date": "2023-09-12T03:49:19-07:00",
@@ -81,7 +81,7 @@
     "path": "/nix/store/wpbqm52dc4y5bqkkqrx1lyr6bk9h43wx-common-dts",
     "rev": "62b3069d6529865fc0229692c1dd28525fc0f650",
     "sha256": "1sn87dplx8gv772lj53h9071xsrplr7b7pyx55322cckjl3xhgsq",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t23x/common-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t23x/common-dts.git"
   },
   "hardware/nvidia/platform/t23x/concord/kernel-dts": {
     "date": "2024-06-10T22:49:06-07:00",
@@ -93,7 +93,7 @@
     "path": "/nix/store/nrg23xmhrrc9ippj62ph3xlvgz5fgz25-concord-dts",
     "rev": "0ae413c18b67c50a18ea1c23c99f377dfa0e6c3b",
     "sha256": "0ph204g1r23s1g559bpca50d7fznb339ndanjdszpnzx5ab5ll44",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t23x/concord-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t23x/concord-dts.git"
   },
   "hardware/nvidia/platform/t23x/p3768/kernel-dts": {
     "date": "2025-02-07T10:27:50-08:00",
@@ -105,7 +105,7 @@
     "path": "/nix/store/a8ql6wnwl19i342p11zdp01w44x7dbal-p3768-dts",
     "rev": "9c243042e7feca16d6c1bf8d2492f79e4aa4bb04",
     "sha256": "1apj1i08spaijmf8qwvlkx6r7wxavg5167f84s7iziqssinm5snq",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t23x/p3768-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t23x/p3768-dts.git"
   },
   "hardware/nvidia/platform/t23x/prometheus/kernel-dts": {
     "date": "2023-06-21T02:07:27-07:00",
@@ -117,7 +117,7 @@
     "path": "/nix/store/yamwx5p3yapgrp50c8njk3h0wf88gzjv-prometheus-dts",
     "rev": "d8885a822406d36abd36b0d959ef5b721a15e63c",
     "sha256": "1xa8haiv5wnpbs18z0nqrq2lpyvrz9ni166pw4ay21gmkl763vxr",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/t23x/prometheus-dts.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/t23x/prometheus-dts.git"
   },
   "hardware/nvidia/platform/tegra/common": {
     "date": "2023-01-31T12:22:24-08:00",
@@ -129,7 +129,7 @@
     "path": "/nix/store/cf04fr825189dvx51wp1a4y4cmsbf2wf-common",
     "rev": "bd5a8c9a96e77b071c4aba5ee4c1562bfd631d58",
     "sha256": "1p2z0rycmcgl3n182xccjafb23qkgmr7sjkcw3wijzzqjqsm1vs4",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/platform/tegra/common.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/platform/tegra/common.git"
   },
   "hardware/nvidia/soc/t19x": {
     "date": "2023-08-06T20:51:42-07:00",
@@ -141,7 +141,7 @@
     "path": "/nix/store/amd5mzjbprblvv490irflysbd5a5syyj-t19x",
     "rev": "45b205ae566c3ce45a184f1ff4ed69477dddb7ad",
     "sha256": "1kib4fwf2m49fg7cymaf5xnwkjicphh7mwl0z0vsg9n6dqi8c779",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/soc/t19x.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/soc/t19x.git"
   },
   "hardware/nvidia/soc/t23x": {
     "date": "2024-05-15T07:05:27-07:00",
@@ -153,7 +153,7 @@
     "path": "/nix/store/fv9j56j317db0dzv0xpg29b0qlgjg2fg-t23x",
     "rev": "4946e3cf631a8f92d7ac01940c227f9cd2647af2",
     "sha256": "1j2hk0gbjjfycmwjx4jybvbrhv5d3vwvlxhq5yr1civwyyr7x8pk",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/soc/t23x.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/soc/t23x.git"
   },
   "hardware/nvidia/soc/tegra": {
     "date": "2025-02-12T10:56:16-08:00",
@@ -165,7 +165,7 @@
     "path": "/nix/store/ya5kx02gl1ljmxs7igssdgl1pamd79lc-tegra",
     "rev": "8cd785702998e37aa1a815509e5da28e7dbeb10f",
     "sha256": "1mmlm5i1ailx5flykxzx81grlsswblfw1n5ppbl7x0wa6wrjqgjz",
-    "url": "https://nv-tegra.nvidia.com/device/hardware/nvidia/soc/tegra.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/device/hardware/nvidia/soc/tegra.git"
   },
   "kernel/kernel-5.10": {
     "date": "2025-02-24T20:21:55-08:00",
@@ -177,7 +177,7 @@
     "path": "/nix/store/w05sz1lbspqpm1p7mdg76kh067m291x8-linux-5.10",
     "rev": "8133aa889de64069251195ad151a876cd0482896",
     "sha256": "0lq8xlmhs33fhp86c24bd7xcxgdlb5xfpbaqm4y810hcf780lfzy",
-    "url": "https://nv-tegra.nvidia.com/linux-5.10.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/linux-5.10.git"
   },
   "kernel/nvgpu": {
     "date": "2024-08-14T10:04:10-07:00",
@@ -189,7 +189,7 @@
     "path": "/nix/store/bbz9zwzxmvz664z79ifpl6ydv2lhl7fy-linux-nvgpu",
     "rev": "3de579438edaaf8fa62510ea0d20ff25bf9f56d4",
     "sha256": "1m3wc3l633g9j935wxfcmyz568v1jlc3ii21ij5119k8n6cs5h6q",
-    "url": "https://nv-tegra.nvidia.com/linux-nvgpu.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/linux-nvgpu.git"
   },
   "kernel/nvidia": {
     "date": "2025-02-12T10:51:04-08:00",
@@ -201,7 +201,7 @@
     "path": "/nix/store/vwnmxqdzsvq9jix2d02k6c047jj53dix-linux-nvidia",
     "rev": "ab7f1b97939d308d70276c228ec893cca62e02f6",
     "sha256": "1nh13rwhsa10x3b87n1j89wixr7b7lpxrmys5jyfhlf3w04hh5di",
-    "url": "https://nv-tegra.nvidia.com/linux-nvidia.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/linux-nvidia.git"
   },
   "kernel/nvidia/drivers/net/ethernet/nvidia/nvethernet/nvethernetrm": {
     "date": "2024-02-26T12:34:40-08:00",
@@ -213,7 +213,7 @@
     "path": "/nix/store/y8bv507r2m989ly6fcdbrjpj8gqsx4kx-nvethernetrm",
     "rev": "606235ffb27196a6cb71e33d0dca263e7273b2a0",
     "sha256": "1x34nd0f940gd84w3qysc9d7h9cwhavqcyrmpll4mdn1h1p77wcd",
-    "url": "https://nv-tegra.nvidia.com/kernel/nvethernetrm.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/kernel/nvethernetrm.git"
   },
   "tegra/argus-cam-libav/argus_cam_libavencoder": {
     "date": "2025-03-17T16:54:05-07:00",
@@ -225,7 +225,7 @@
     "path": "/nix/store/kzxnvc965wpm8nghcz9kplvr6dfhh3xy-argus_cam_libavencoder",
     "rev": "15a658a8ea705d3e011e07632e400671de66e959",
     "sha256": "0nldhsmw2v56jhivzqid3c466qsn1iy8yjl82zc8c87ra0b1sccw",
-    "url": "https://nv-tegra.nvidia.com/tegra/argus-cam-libav/argus_cam_libavencoder.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/argus-cam-libav/argus_cam_libavencoder.git"
   },
   "tegra/cuda-src/nvsample_cudaprocess": {
     "date": "2025-03-17T16:54:16-07:00",
@@ -237,7 +237,7 @@
     "path": "/nix/store/gk01s11nck71kh4swchhiypikqjgwbmq-nvsample_cudaprocess",
     "rev": "3cf64a734734deb9c3b8fa2a864ca7ba17fc14ad",
     "sha256": "136bzq8dysa21hxajzkdq1cvpv6vbij4hshniyqlgdx4wypyz3x7",
-    "url": "https://nv-tegra.nvidia.com/tegra/cuda-src/nvsample_cudaprocess.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/cuda-src/nvsample_cudaprocess.git"
   },
   "tegra/gfx-src/nv-xconfig": {
     "date": "2025-03-17T16:54:06-07:00",
@@ -249,7 +249,7 @@
     "path": "/nix/store/78c9456l97ah567s79ncgvd3p26bhdsf-nv-xconfig",
     "rev": "99b3fcb8c364eb9f2d2e0d64e964298c8dd5db3c",
     "sha256": "18rns9sm438s9nmd3kvm0c1ldlw6v6szkj2zl01a5x96m9xfa0p7",
-    "url": "https://nv-tegra.nvidia.com/tegra/gfx-src/nv-xconfig.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gfx-src/nv-xconfig.git"
   },
   "tegra/gst-src/gst-egl": {
     "date": "2025-03-17T16:54:07-07:00",
@@ -261,7 +261,7 @@
     "path": "/nix/store/zq1vs2y6ywymbjpi3fagbhhnkfrl1w56-gst-egl",
     "rev": "29d1276f5d42d71b85cf722ba7c6d97bccecc4df",
     "sha256": "0zd48rdjrrfb6wl9yb7a4gp0bvzk3djawbvc6qs1r6kkyf1hknnp",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-egl.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-egl.git"
   },
   "tegra/gst-src/gst-jpeg": {
     "date": "2025-03-17T16:54:06-07:00",
@@ -273,7 +273,7 @@
     "path": "/nix/store/czdg6kfh1lrmgg2x4rpsl5280s8lvqs6-gst-jpeg",
     "rev": "7fb6bb01f1e599af63b1e10e36abbeb8ff934446",
     "sha256": "17fijpyn7vc05c1pca861wjmpm0i48nj3pqp0ff9lylxhkl53z7d",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-jpeg.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-jpeg.git"
   },
   "tegra/gst-src/gst-nvarguscamera": {
     "date": "2025-03-17T16:54:15-07:00",
@@ -285,7 +285,7 @@
     "path": "/nix/store/r7a2bw90wrxq1wd6pqq2khrssjkj2220-gst-nvarguscamera",
     "rev": "bfc1490c5f58755883d213765d5b185d16ed686f",
     "sha256": "1sln7dfy5blpn6gv0iprlicf12iyjalkjxxy39qzj8czwcidxnxr",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvarguscamera.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvarguscamera.git"
   },
   "tegra/gst-src/gst-nvcompositor": {
     "date": "2025-03-17T16:54:23-07:00",
@@ -297,7 +297,7 @@
     "path": "/nix/store/g32fi6fqc2mfa733ki42gcycpdidycc1-gst-nvcompositor",
     "rev": "f18ad81ac1ca411d57228d7d38ca7d4cd1b140dd",
     "sha256": "1gy4zipx5a099imr69x0hyhckhlyd8ljszfpq3rp5gly3vh1g96r",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvcompositor.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvcompositor.git"
   },
   "tegra/gst-src/gst-nvtee": {
     "date": "2025-03-17T16:54:03-07:00",
@@ -309,7 +309,7 @@
     "path": "/nix/store/74b4jzjkldp5d07px8hma4hbff4v2yw4-gst-nvtee",
     "rev": "799c0f61c35a9e34c92f37eb7aeca4276f175302",
     "sha256": "1jw7arxqgm8z36vf9ih6l1rdl0z9zvh9ynb80idc60fqhcdw5v99",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvtee.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvtee.git"
   },
   "tegra/gst-src/gst-nvv4l2camera": {
     "date": "2025-03-17T16:54:16-07:00",
@@ -321,7 +321,7 @@
     "path": "/nix/store/a2qixdpma2kq85kynx5kf9wd26dn32f6-gst-nvv4l2camera",
     "rev": "37a2d1d0114afbd5260a6d66dff50cdb99d2e816",
     "sha256": "0msjjrl9h94m3z4w8nlam4zrm550qdw30c4i0ak7nbi68i4v2pjd",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvv4l2camera.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvv4l2camera.git"
   },
   "tegra/gst-src/gst-nvvidconv": {
     "date": "2025-03-17T16:54:24-07:00",
@@ -333,7 +333,7 @@
     "path": "/nix/store/jmcdp90ipsn02mmgj4x578spl7rglxp7-gst-nvvidconv",
     "rev": "77b817313a346da1f53f1d6a9c7de1e1d4438964",
     "sha256": "03k91s91ccg089nrs70qvhg4dhb0jhhyv98s99gap9nzsina7f8w",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvvidconv.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvvidconv.git"
   },
   "tegra/gst-src/gst-nvvideo4linux2": {
     "date": "2025-03-17T16:54:04-07:00",
@@ -345,7 +345,7 @@
     "path": "/nix/store/k6zj54qk5am523cj3xpmw19n7dc86w4d-gst-nvvideo4linux2",
     "rev": "d92d2bb91c1d6413d90f50c068ea1e70afe96448",
     "sha256": "0140z19dyz6ll5aknp22jjl4b3hv0lqh69f7nnsng9maslgg54pm",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/gst-nvvideo4linux2.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/gst-nvvideo4linux2.git"
   },
   "tegra/gst-src/libgstnvcustomhelper": {
     "date": "2025-03-17T16:54:05-07:00",
@@ -357,7 +357,7 @@
     "path": "/nix/store/k8zvj62v1w434ffaw0d9qmch2c5xq2vn-libgstnvcustomhelper",
     "rev": "c58a13a5ed5626128782f39bb31b097e5b75cd6b",
     "sha256": "070smn81wb08snry32m2jlfln9jflffjhm0xyd2n7q000q3yir8m",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/libgstnvcustomhelper.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/libgstnvcustomhelper.git"
   },
   "tegra/gst-src/libgstnvdrmvideosink": {
     "date": "2025-03-17T16:54:04-07:00",
@@ -369,7 +369,7 @@
     "path": "/nix/store/14sljzrja6vj4l1im4rmki5fsdbwm35j-libgstnvdrmvideosink",
     "rev": "2ae4774f817a48257da66da134491ebf1c503dea",
     "sha256": "11p9qxsbn76q1v9l76jngl6c4ld1iip1zrnclz8jy6iv5w4vh51v",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/libgstnvdrmvideosink.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/libgstnvdrmvideosink.git"
   },
   "tegra/gst-src/libgstnvvideosinks": {
     "date": "2025-03-17T16:54:28-07:00",
@@ -381,7 +381,7 @@
     "path": "/nix/store/bmxprmrcb5g5ka18nn0fg5h4akrynymx-libgstnvvideosinks",
     "rev": "27f986b398d49de962d98faf79d0d11809876640",
     "sha256": "04qhxva7xnqqqndnacs9nyw5fnaqg711llchy6xqh5y9931czcg3",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/libgstnvvideosinks.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/libgstnvvideosinks.git"
   },
   "tegra/gst-src/nvgstapps": {
     "date": "2025-03-17T16:54:27-07:00",
@@ -393,7 +393,7 @@
     "path": "/nix/store/610pmrldl2aziiiv1iysg7f89iy5flya-nvgstapps",
     "rev": "ff4fe646bcf1c5f015afb9c5f679aa2bb687acd2",
     "sha256": "0ajmz01yrsb60288v29nmw4q897gp96cfikbwcp3qvardq2kd05d",
-    "url": "https://nv-tegra.nvidia.com/tegra/gst-src/nvgstapps.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/gst-src/nvgstapps.git"
   },
   "tegra/kernel-src/nv-kernel-display-driver": {
     "date": "2025-03-17T16:54:27-07:00",
@@ -405,7 +405,7 @@
     "path": "/nix/store/g57pr8mzxs9w6wrn8zxgnpm7p15k06a4-nv-kernel-display-driver",
     "rev": "d2e89cc7e6cf3c7f813e21a2599d7d8473520ce8",
     "sha256": "0r8zfmc6nvw8p6n1cba9bg9cac468d7isbr9c7z9a5vjf0ja0k56",
-    "url": "https://nv-tegra.nvidia.com/tegra/kernel-src/nv-kernel-display-driver.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/kernel-src/nv-kernel-display-driver.git"
   },
   "tegra/nv-sci-src/nvsci_headers": {
     "date": "2025-03-17T16:54:24-07:00",
@@ -417,7 +417,7 @@
     "path": "/nix/store/8xwsibyqzfhs6mnik2krp5hsbh7mv90p-nvsci_headers",
     "rev": "cd53449a7732970cba29b4cdd65232ae9012fdfe",
     "sha256": "1qf45i60qn6gpgl8d8yc6xb48ixvx7m42s5qcpl34bibbx615mmq",
-    "url": "https://nv-tegra.nvidia.com/tegra/nv-sci-src/nvsci_headers.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/nv-sci-src/nvsci_headers.git"
   },
   "tegra/optee-src/atf": {
     "date": "2025-03-17T16:54:22-07:00",
@@ -429,7 +429,7 @@
     "path": "/nix/store/y0r57ax4qpadcr1yb0215dnkwf374fx9-atf",
     "rev": "faabf7e4257ec4c18b409816535ca76763858bb9",
     "sha256": "0mq5q5yvqr91slg0wpdh8h6i2v1qkpsa8lv3ws4205ilbwx6j23l",
-    "url": "https://nv-tegra.nvidia.com/tegra/optee-src/atf.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/optee-src/atf.git"
   },
   "tegra/optee-src/nv-optee": {
     "date": "2025-03-17T16:54:14-07:00",
@@ -441,7 +441,7 @@
     "path": "/nix/store/3rfmlz3q3i3mdghrvwy8sbq949963253-nv-optee",
     "rev": "6326b6b0939bfd846ef3b9ab9ecf0140f85fbfa1",
     "sha256": "01iw14i5qn78xkiwfb5p0fic9pdpszq55va7gsawg3fqzrffbvh9",
-    "url": "https://nv-tegra.nvidia.com/tegra/optee-src/nv-optee.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/optee-src/nv-optee.git"
   },
   "tegra/v4l2-src/libv4l2_nvargus": {
     "date": "2025-03-17T16:54:14-07:00",
@@ -453,7 +453,7 @@
     "path": "/nix/store/js192x6qsbza0acgsbbxc7mpjmkkz9zb-libv4l2_nvargus",
     "rev": "b712d69f27a89e5c727ab3b720c6ed1cc980f7c7",
     "sha256": "17px1zlf8ra5mv68n73whdz515w4gklcid5n3klgfwpcvrimb0pp",
-    "url": "https://nv-tegra.nvidia.com/tegra/v4l2-src/libv4l2_nvargus.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/v4l2-src/libv4l2_nvargus.git"
   },
   "tegra/v4l2-src/v4l2_libs": {
     "date": "2025-03-17T16:54:15-07:00",
@@ -465,6 +465,6 @@
     "path": "/nix/store/nqkzvwindklp19myz5lksif0a8zgcwsc-v4l2_libs",
     "rev": "f9b0452cb040615d39056f749e0637da3e1c2e1d",
     "sha256": "07zi5z05mh6cg5dcydiy5bcs5pqkmshgcdwsrwf0h52vyfh44xvb",
-    "url": "https://nv-tegra.nvidia.com/tegra/v4l2-src/v4l2_libs.git"
+    "url": "https://gitlab.com/nvidia/nv-tegra/tegra/v4l2-src/v4l2_libs.git"
   }
 }
